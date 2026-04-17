@@ -2,9 +2,9 @@
 
 ## Project overview
 
-**discord-reaction-pulse** is a dynamic-cadence Discord reaction skill for [OpenClaw](https://github.com/search?q=OpenClaw). It monitors Discord messages and applies emoji reactions at an adaptive rate, adjusting cadence based on channel activity, message context, and configured policies.
+**discord-reaction-pulse** is a dynamic-cadence Discord reaction skill for OpenClaw. It monitors Discord messages and applies emoji reactions at an adaptive rate, adjusting cadence based on channel activity, message context, and configured policies.
 
-This is a greenfield project. The repository was initialized on 2026-04-14 and is in early development.
+This is a greenfield project. As of 2026-04-17 the repository contains only this `CLAUDE.md` — no source, tests, configuration, or tooling have been committed yet. The language, framework, and build system are still to be decided.
 
 ## Repository structure
 
@@ -96,6 +96,6 @@ This project is a skill/plugin for the OpenClaw platform. Follow OpenClaw's skil
 
 - Read files before modifying them.
 - Do not create documentation files (README, etc.) unless explicitly asked.
-- When the build/test toolchain is set up, always run tests after making changes.
-- If the language/framework is not yet chosen, ask before assuming one.
-- This CLAUDE.md should be updated as the project evolves — add build commands, architecture details, and conventions as they are established.
+- When the build/test toolchain is set up, run tests after making changes.
+- The language/framework is not yet chosen — ask before assuming one.
+- Update this file as the project evolves: add build commands, architecture details, and conventions as they are established.
